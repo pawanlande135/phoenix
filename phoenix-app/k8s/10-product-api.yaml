@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: product-api
-          image: phoenix-product-api:v1
+          image: pawanlande135/backend-argo:latest
           imagePullPolicy: IfNotPresent   # use the image loaded into kind
           ports:
             - containerPort: 8000
