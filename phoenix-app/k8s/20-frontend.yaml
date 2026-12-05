@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: phoenix-frontend:v1
+          image: pawanlande135/frontend-argo:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
